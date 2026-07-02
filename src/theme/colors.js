@@ -17,6 +17,11 @@ export const colors = {
   gold:            "#F59E0B",
   white:           "#FFFFFF",
   overlay:         "rgba(0,0,0,0.6)",
+  
+  // الألوان الجديدة التي طلبتها يا غالي:
+  pureWhite:       "#FFFFFF",       // أبيض ناصع جداً بأعلى درجة
+  snowWhite:       "#F2F5FA",       // أبيض ثلجي مائل للبرودة
+  transparentSky:  "rgba(135, 206, 250, 0.2)", // سمائي شفاف (Sky Blue مع شفافية 20%)
 };
 
 export const fonts = {
